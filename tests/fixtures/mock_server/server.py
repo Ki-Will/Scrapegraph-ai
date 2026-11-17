@@ -17,6 +17,8 @@ from typing import Dict, Optional
 from urllib.parse import parse_qs, urlparse
 
 
+import utils.transport
+import utils.session
 class MockHTTPRequestHandler(BaseHTTPRequestHandler):
     """Request handler for the mock HTTP server."""
 
